@@ -18,6 +18,6 @@ let () =
             "-cclib"; "src/icon.res";
           ]
       | _ ->
-          [ "-cclib"; "-s" ]
+          [ "-cclib"; "-s"; "-cclib"; "-lpulse" ]
     )
   )
